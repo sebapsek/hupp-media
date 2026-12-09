@@ -1,0 +1,21 @@
+@font-face{font-family:Baloo;font-weight:500;src:url(assets/baloo-2-latin-500-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122,U+2190-21FF}
+@font-face{font-family:Baloo;font-weight:500;src:url(assets/baloo-2-latin-ext-500-normal.woff2);unicode-range:U+0100-02AF,U+1E00-1EFF}
+@font-face{font-family:Baloo;font-weight:600;src:url(assets/baloo-2-latin-600-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F,U+2190-21FF}
+@font-face{font-family:Baloo;font-weight:600;src:url(assets/baloo-2-latin-ext-600-normal.woff2);unicode-range:U+0100-02AF,U+1E00-1EFF}
+@font-face{font-family:Baloo;font-weight:800;src:url(assets/baloo-2-latin-800-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F,U+2190-21FF}
+@font-face{font-family:Baloo;font-weight:800;src:url(assets/baloo-2-latin-ext-800-normal.woff2);unicode-range:U+0100-02AF,U+1E00-1EFF}
+@font-face{font-family:Nunito;font-weight:700;src:url(assets/nunito-latin-700-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F,U+2190-21FF}
+@font-face{font-family:Nunito;font-weight:700;src:url(assets/nunito-latin-ext-700-normal.woff2);unicode-range:U+0100-02AF,U+1E00-1EFF}
+@font-face{font-family:Nunito;font-weight:800;src:url(assets/nunito-latin-800-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F,U+2190-21FF}
+@font-face{font-family:Nunito;font-weight:800;src:url(assets/nunito-latin-ext-800-normal.woff2);unicode-range:U+0100-02AF,U+1E00-1EFF}
+:root{--navy:#1E2A44;--mint:#37B5A0;--mintd:#24826F;--blue:#2F6FB2;--cream:#FFF3DC;--yel1:#FFE38A;--yel2:#FFC94A;--pink:#E98AA6}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1350px;overflow:hidden}
+body{font-family:Nunito,sans-serif;color:var(--navy);position:relative}
+.h{font-family:Baloo;font-weight:800;line-height:1.02;letter-spacing:-1px}
+.abs{position:absolute}
+.foot{position:absolute;left:0;right:0;bottom:46px;display:flex;justify-content:center}
+.pill{display:inline-flex;align-items:center;gap:14px;background:var(--navy);color:#fff;border-radius:999px;padding:18px 38px;font-family:Baloo;font-weight:700;font-size:34px}
+.pill b{color:var(--yel1);font-weight:800}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:#ffffff88}
+.spark{position:absolute;border-radius:50%;background:#fff}

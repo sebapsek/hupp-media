@@ -1,257 +1,257 @@
 {
-  "account_id": "17841455292030822",
-  "account_name": "hupp.oyun",
-  "rules": "Yalnızca approved=true ve posted=false olan ilk gönderi paylaşılır. Kişisel bilgi (isim, aile, meslek, ses) içeren hiçbir şey paylaşılmaz. is_ai_generated ayarlanmaz.",
-  "items": [
-    {
-      "id": "q1-01",
-      "batch": "q1",
-      "type": "image",
-      "image_urls": [
-        "https://raw.githubusercontent.com/sebapsek/hupp-media/main/ig/q1/q1_01.jpg"
-      ],
-      "caption": "İkişer ikişer sayalım! 2, 4, 6… Sıradaki sinekte hangi sayı var? 🪰🔢\n\nCevabı çocuğunuzla birlikte yorumlara yazın 👇\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #okulöncesietkinlik #saymaoyunu #matematikoyunu #çocuklaoyun #eğiticioyun #oyunlaöğrenme #anneçocuk #3yaş #4yaş #5yaş #6yaş",
-      "alt_text": "Sırtında 2, 4, 6 ve soru işareti yazan sinekler: sıradaki sayı hangisi?",
-      "approved": true,
-      "posted": true,
-      "posted_at": "2026-12-10T11:05:11+03:00",
-      "media_id": "17955123690056543"
-    },
-    {
-      "id": "q1-02",
-      "batch": "q1",
-      "type": "image",
-      "image_urls": [
-        "https://raw.githubusercontent.com/sebapsek/hupp-media/main/ig/q1/q1_02.jpg"
-      ],
-      "caption": "Beşer beşer sayıyoruz: 5, 10, 15… 🐝\n\nSıradaki arının sırtında hangi sayı olmalı? Büyük kardeşler için güzel bir soru! 👇\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #okulöncesietkinlik #saymaoyunu #matematikoyunu #çocuklaoyun #eğiticioyun #oyunlaöğrenme #anneçocuk #3yaş #4yaş #5yaş #6yaş #7yaş #8yaş",
-      "alt_text": "Sırtında 5, 10, 15 ve soru işareti yazan arılar.",
-      "approved": true,
-      "posted": true,
-      "posted_at": "2026-12-10T19:09:45+03:00",
-      "media_id": "17913206166325685"
-    },
-    {
-      "id": "q1-03",
-      "batch": "q1",
-      "type": "image",
-      "image_urls": [
-        "https://raw.githubusercontent.com/sebapsek/hupp-media/main/ig/q1/q1_03.jpg"
-      ],
-      "caption": "Eyvah, bir sinek uçup gitmiş! 1, 2, ?, 4, 5 🪰\n\nHangi sayı eksik? Miniklere ilk sayma alıştırması 👇\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #okulöncesietkinlik #saymaoyunu #matematikoyunu #çocuklaoyun #eğiticioyun #oyunlaöğrenme #anneçocuk #3yaş #4yaş #5yaş #6yaş",
-      "alt_text": "1, 2, soru işareti, 4, 5 yazan sinekler.",
-      "approved": true,
-      "posted": true,
-      "posted_at": "2026-12-11T11:00:16+03:00",
-      "media_id": "18121523366600050"
-    },
-    {
-      "id": "q1-04",
-      "batch": "q1",
-      "type": "image",
-      "image_urls": [
-        "https://raw.githubusercontent.com/sebapsek/hupp-media/main/ig/q1/q1_04.jpg"
-      ],
-      "caption": "Roket gibi geriye sayıyoruz: 10, 9, 8… 🚀\n\nSıradaki altın sinekte hangi sayı var? 👇\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #okulöncesietkinlik #saymaoyunu #matematikoyunu #çocuklaoyun #eğiticioyun #oyunlaöğrenme #anneçocuk #3yaş #4yaş #5yaş #6yaş",
-      "alt_text": "10, 9, 8 ve soru işareti yazan altın sinekler.",
-      "approved": true,
-      "posted": true,
-      "posted_at": "2026-12-11T19:00:18+03:00",
-      "media_id": "18292313836295727"
-    },
-    {
-      "id": "q1-05",
-      "batch": "q1",
-      "type": "image",
-      "image_urls": [
-        "https://raw.githubusercontent.com/sebapsek/hupp-media/main/ig/q1/q1_05.jpg"
-      ],
-      "caption": "2 arı + 3 sinek = kaç böcek? 🐝🪰\n\nParmakla tek tek sayarak bulmak serbest! Cevabınızı yazın 👇\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #okulöncesietkinlik #saymaoyunu #matematikoyunu #çocuklaoyun #eğiticioyun #oyunlaöğrenme #anneçocuk #3yaş #4yaş #5yaş #6yaş #7yaş",
-      "alt_text": "İki arı ve üç sinek: toplam kaç böcek?",
-      "approved": true,
-      "posted": true,
-      "posted_at": "2026-12-12T11:00:00+03:00",
-      "media_id": "18118638584156639"
-    },
-    {
-      "id": "q1-06",
-      "batch": "q1",
-      "type": "image",
-      "image_urls": [
-        "https://raw.githubusercontent.com/sebapsek/hupp-media/main/ig/q1/q1_06.jpg"
-      ],
-      "caption": "Hadi sayalım! Bu resimde kaç sinek var? 🪰\n\nKüçükler parmakla, büyükler gözle saysın 😄 Cevaplar yorumlara 👇\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #dikkatoyunu #bulmaca #görselalgı #dikkatgeliştirme #evdeetkinlik #çocuklaoyun #anneçocukoyunları #okulöncesietkinlik",
-      "alt_text": "Kartın üzerine dağılmış sinekler: kaç tane?",
-      "approved": true,
-      "posted": false
-    },
-    {
-      "id": "q1-07",
-      "batch": "q1",
-      "type": "image",
-      "image_urls": [
-        "https://raw.githubusercontent.com/sebapsek/hupp-media/main/ig/q1/q1_07.jpg"
-      ],
-      "caption": "A harfiyle başlayan böcek hangisi? 🐝🔤\n\nİpucu: bal yapar, vız vız uçar! Bildiniz mi? 👇\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #harföğreniyorum #okumayazma #1sınıf #okulahazırlık #anasınıfı #kelimeoyunu #türkçeoyun #eğiticioyunlar #ilkokuletkinlikleri",
-      "alt_text": "Büyük A harfi ve bir arı: A ile başlayan böcek.",
-      "approved": true,
-      "posted": false
-    },
-    {
-      "id": "q1-08",
-      "batch": "q1",
-      "type": "image",
-      "image_urls": [
-        "https://raw.githubusercontent.com/sebapsek/hupp-media/main/ig/q1/q1_08.jpg"
-      ],
-      "caption": "Sineklerin sırtındaki harfler karışmış: I, A, R 🔤\n\nDoğru sıralayınca hangi böcek çıkıyor? 👇 Maxi profilindeki kelime oyunlarının tadında!\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #harföğreniyorum #okumayazma #1sınıf #okulahazırlık #anasınıfı #kelimeoyunu #türkçeoyun #eğiticioyunlar #ilkokuletkinlikleri",
-      "alt_text": "Sırtında I, A, R harfleri olan sinekler: doğru sıralayınca hangi kelime çıkar?",
-      "approved": true,
-      "posted": false
-    },
-    {
-      "id": "q1-09",
-      "batch": "q1",
-      "type": "image",
-      "image_urls": [
-        "https://raw.githubusercontent.com/sebapsek/hupp-media/main/ig/q1/q1_09.jpg"
-      ],
-      "caption": "Mini profili 3-4 yaş içindir 🟢\n\n🐌 Yavaş böcekler, süre baskısı yok\n🔊 Süpürge konuşarak yol gösterir\n🔵 Noktalarla ilk sayma adımları\n\nOkuma bilmeyen minikler de tek başına oynayabilir 🤍\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #3yaş #4yaş #3yaşetkinlik #4yaşetkinlik #okulöncesi #annebebek #anneçocuk #eğiticioyun #çocukgelişimi",
-      "alt_text": "Mini profili: 3-4 yaş için yavaş böcekler ve sesli rehberlik.",
-      "approved": true,
-      "posted": false
-    },
-    {
-      "id": "q1-10",
-      "batch": "q1",
-      "type": "image",
-      "image_urls": [
-        "https://raw.githubusercontent.com/sebapsek/hupp-media/main/ig/q1/q1_10.jpg"
-      ],
-      "caption": "Midi profili 5-6 yaş içindir 🔵\n\n🔢 10'a kadar sayma ve sıralama\n✌️ İkişer ikişer sayma\n🔤 İlk harf oyunları\n\nOkula hazırlık döneminde eğlenceli bir tekrar!\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #5yaş #6yaş #5yaşetkinlik #6yaşetkinlik #anasınıfı #okulahazırlık #eğiticioyun #harföğreniyorum",
-      "alt_text": "Midi profili: 5-6 yaş için sayma ve ilk harf oyunları.",
-      "approved": true,
-      "posted": false
-    },
-    {
-      "id": "q1-11",
-      "batch": "q1",
-      "type": "image",
-      "image_urls": [
-        "https://raw.githubusercontent.com/sebapsek/hupp-media/main/ig/q1/q1_11.jpg"
-      ],
-      "caption": "Maxi profili 7-8 yaş içindir 🩷\n\n🔢 3'er, 4'er, 5'er ritmik sayma, geriye sayma, toplama\n📖 Kelime oyunları\n⚡ Zorluk çocuğun başarısına göre ayarlanır\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #7yaş #8yaş #1sınıf #2sınıf #ilkokul #okumayazma #matematikoyunu #eğiticioyun",
-      "alt_text": "Maxi profili: 7-8 yaş için ritmik sayma, toplama ve kelime oyunları.",
-      "approved": true,
-      "posted": false
-    },
-    {
-      "id": "q1-12",
-      "batch": "q1",
-      "type": "image",
-      "image_urls": [
-        "https://raw.githubusercontent.com/sebapsek/hupp-media/main/ig/q1/q1_12.jpg"
-      ],
-      "caption": "1. dünya: Evimiz 🏠\n\nSalondan mutfağa 8 oda, her yerde sinek var! Hupp hepsini nazikçe yakalıyor, sonra bahçeye bırakıyor 🌸\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #çocukoyunları #mobiloyun #androidoyun #reklamsızoyun #eğiticiuygulama #okulöncesi #çocukgelişimi #ebeveynlik #annelik",
-      "alt_text": "Pencere, tablo ve halı olan bir oda: Evimiz dünyası.",
-      "approved": true,
-      "posted": false
-    },
-    {
-      "id": "q1-13",
-      "batch": "q1",
-      "type": "image",
-      "image_urls": [
-        "https://raw.githubusercontent.com/sebapsek/hupp-media/main/ig/q1/q1_13.jpg"
-      ],
-      "caption": "2. dünya: Çiçek Bahçesi 🌸\n\nArılar, kelebekler ve zikzak uçan misafirler… Çiçeklerin arasında 8 yeni oda seni bekliyor!\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #çocukoyunları #mobiloyun #androidoyun #reklamsızoyun #eğiticiuygulama #okulöncesi #çocukgelişimi #ebeveynlik #annelik",
-      "alt_text": "Güneş, bulut, çiçekler ve çit olan bir bahçe: Çiçek Bahçesi dünyası.",
-      "approved": true,
-      "posted": false
-    },
-    {
-      "id": "q1-14",
-      "batch": "q1",
-      "type": "image",
-      "image_urls": [
-        "https://raw.githubusercontent.com/sebapsek/hupp-media/main/ig/q1/q1_14.jpg"
-      ],
-      "caption": "3. dünya: Kamp Ormanı 🌲🏕️\n\nÇam ağaçları, çadır, kamp ateşi ve parıldayan ateş böcekleri… Macera burada devam ediyor!\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #çocukoyunları #mobiloyun #androidoyun #reklamsızoyun #eğiticiuygulama #okulöncesi #çocukgelişimi #ebeveynlik #annelik",
-      "alt_text": "Çam ağaçları, çadır ve kamp ateşi olan orman: Kamp Ormanı dünyası.",
-      "approved": true,
-      "posted": false
-    },
-    {
-      "id": "q1-15",
-      "batch": "q1",
-      "type": "image",
-      "image_urls": [
-        "https://raw.githubusercontent.com/sebapsek/hupp-media/main/ig/q1/q1_15.jpg"
-      ],
-      "caption": "Nasıl oynanır? Çok kolay! ☝️\n\nSüpürgeyi tek parmakla sürükle, böceğe yaklaş ve… Hupp! 🌀 3 yaşındaki minikler bile hemen öğreniyor.\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #çocukoyunları #mobiloyun #androidoyun #reklamsızoyun #eğiticiuygulama #okulöncesi #çocukgelişimi #ebeveynlik #annelik",
-      "alt_text": "Parmakla sürüklenen süpürge ve yakalanacak sinek.",
-      "approved": true,
-      "posted": false
-    },
-    {
-      "id": "q1-16",
-      "batch": "q1",
-      "type": "image",
-      "image_urls": [
-        "https://raw.githubusercontent.com/sebapsek/hupp-media/main/ig/q1/q1_16.jpg"
-      ],
-      "caption": "Okuma bilmiyor ama tek başına oynuyor! 🔊\n\nHupp! çocuğa sesle yol gösterir: \"Üç sinek yakala!\" Basılacak düğme de parlayıp ses verir. Mini profilinde süre baskısı da yok 🤍\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #okulöncesi #3yaş #4yaş #okumabilmeyen #sesliyönlendirme #eğiticioyun #annebebek #çocukgelişimi",
-      "alt_text": "Konuşan süpürge: Üç sinek yakala!",
-      "approved": true,
-      "posted": false
-    },
-    {
-      "id": "q1-17",
-      "batch": "q1",
-      "type": "image",
-      "image_urls": [
-        "https://raw.githubusercontent.com/sebapsek/hupp-media/main/ig/q1/q1_17.jpg"
-      ],
-      "caption": "Hupp'ın sözü: hiçbir böceğe zarar gelmez! 🌸\n\nOda bitince bütün böcekler bahçeye bırakılır, el sallayıp uçarlar. Çocuklara canlılara nazik olmayı oyunla anlatmanın tatlı bir yolu 🤍\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #doğasevgisi #hayvansevgisi #değerlereğitimi #okulöncesi #çocuklariçin #eğiticioyun #nazikol",
-      "alt_text": "Böcekler bahçeye bırakılıyor: hiçbirine zarar gelmez.",
-      "approved": true,
-      "posted": false
-    },
-    {
-      "id": "q1-18",
-      "batch": "q1",
-      "type": "image",
-      "image_urls": [
-        "https://raw.githubusercontent.com/sebapsek/hupp-media/main/ig/q1/q1_18.jpg"
-      ],
-      "caption": "Hafta sonu için ekransız bir etkinlik: kağıt sinek avı! ✂️🪰\n\n1️⃣ Kağıttan sinekler kesin\n2️⃣ Üstüne harf ya da sayı yazın\n3️⃣ Odaya saklayın\n4️⃣ Çocuk bulsun ve sırayla dizsin\n\nKaydedin, hafta sonu deneyin 📌\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #ekransızetkinlik #evdeetkinlik #haftasonuetkinliği #okulöncesietkinlik #montessorievde #anneçocukaktivite #elişi",
-      "alt_text": "Ekransız etkinlik adımları: kağıttan sinek kes, harf ya da sayı yaz, sakla, buldur.",
-      "approved": true,
-      "posted": false
-    },
-    {
-      "id": "q1-19",
-      "batch": "q1",
-      "type": "image",
-      "image_urls": [
-        "https://raw.githubusercontent.com/sebapsek/hupp-media/main/ig/q1/q1_19.jpg"
-      ],
-      "caption": "Dikkat oyunu! 👀 Bu resimdeki böceklerden hangisi diğerlerinden farklı?\n\nBulan miniklere alkış 👏 Cevabınızı yazın 👇\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #dikkatoyunu #bulmaca #görselalgı #dikkatgeliştirme #evdeetkinlik #çocuklaoyun #anneçocukoyunları #okulöncesietkinlik",
-      "alt_text": "Sekiz arı ve bir altın sinek: hangisi farklı?",
-      "approved": true,
-      "posted": false
-    },
-    {
-      "id": "q1-20",
-      "batch": "q1",
-      "type": "image",
-      "image_urls": [
-        "https://raw.githubusercontent.com/sebapsek/hupp-media/main/ig/q1/q1_20.jpg"
-      ],
-      "caption": "Reklam yok, satın alma yok, veri toplama yok, internet gerekmez 🤍\n\nÇocuğunuz oynarken siz gönül rahatlığıyla kahvenizi için ☕\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #reklamsızoyun #güvenliuygulama #ekransüresi #bilinçliebeveyn #ebeveynlik #annelik #babalık #eğiticiuygulama",
-      "alt_text": "Reklamsız, internetsiz, güvenli: Hupp! ebeveyn kartı.",
-      "approved": true,
-      "posted": false
-    }
-  ]
+ "account_id": "17841455292030822",
+ "account_name": "hupp.oyun",
+ "rules": "Yalnızca approved=true ve posted=false olan ilk gönderi paylaşılır. Kişisel bilgi (isim, aile, meslek, ses) içeren hiçbir şey paylaşılmaz. is_ai_generated ayarlanmaz.",
+ "items": [
+  {
+   "id": "q1-01",
+   "batch": "q1",
+   "type": "image",
+   "image_urls": [
+    "https://raw.githubusercontent.com/sebapsek/hupp-media/main/ig/q1/q1_01.jpg"
+   ],
+   "caption": "İkişer ikişer sayalım! 2, 4, 6… Sıradaki sinekte hangi sayı var? 🪰🔢\n\nCevabı çocuğunuzla birlikte yorumlara yazın 👇\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #okulöncesietkinlik #saymaoyunu #matematikoyunu #çocuklaoyun #eğiticioyun #oyunlaöğrenme #anneçocuk #3yaş #4yaş #5yaş #6yaş",
+   "alt_text": "Sırtında 2, 4, 6 ve soru işareti yazan sinekler: sıradaki sayı hangisi?",
+   "approved": true,
+   "posted": true,
+   "posted_at": "2026-12-10T11:05:11+03:00",
+   "media_id": "17955123690056543"
+  },
+  {
+   "id": "q1-02",
+   "batch": "q1",
+   "type": "image",
+   "image_urls": [
+    "https://raw.githubusercontent.com/sebapsek/hupp-media/main/ig/q1/q1_02.jpg"
+   ],
+   "caption": "Beşer beşer sayıyoruz: 5, 10, 15… 🐝\n\nSıradaki arının sırtında hangi sayı olmalı? Büyük kardeşler için güzel bir soru! 👇\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #okulöncesietkinlik #saymaoyunu #matematikoyunu #çocuklaoyun #eğiticioyun #oyunlaöğrenme #anneçocuk #3yaş #4yaş #5yaş #6yaş #7yaş #8yaş",
+   "alt_text": "Sırtında 5, 10, 15 ve soru işareti yazan arılar.",
+   "approved": true,
+   "posted": true,
+   "posted_at": "2026-12-10T19:09:45+03:00",
+   "media_id": "17913206166325685"
+  },
+  {
+   "id": "q1-03",
+   "batch": "q1",
+   "type": "image",
+   "image_urls": [
+    "https://raw.githubusercontent.com/sebapsek/hupp-media/main/ig/q1/q1_03.jpg"
+   ],
+   "caption": "Eyvah, bir sinek uçup gitmiş! 1, 2, ?, 4, 5 🪰\n\nHangi sayı eksik? Miniklere ilk sayma alıştırması 👇\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #okulöncesietkinlik #saymaoyunu #matematikoyunu #çocuklaoyun #eğiticioyun #oyunlaöğrenme #anneçocuk #3yaş #4yaş #5yaş #6yaş",
+   "alt_text": "1, 2, soru işareti, 4, 5 yazan sinekler.",
+   "approved": true,
+   "posted": true,
+   "posted_at": "2026-12-11T11:00:16+03:00",
+   "media_id": "18121523366600050"
+  },
+  {
+   "id": "q1-04",
+   "batch": "q1",
+   "type": "image",
+   "image_urls": [
+    "https://raw.githubusercontent.com/sebapsek/hupp-media/main/ig/q1/q1_04.jpg"
+   ],
+   "caption": "Roket gibi geriye sayıyoruz: 10, 9, 8… 🚀\n\nSıradaki altın sinekte hangi sayı var? 👇\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #okulöncesietkinlik #saymaoyunu #matematikoyunu #çocuklaoyun #eğiticioyun #oyunlaöğrenme #anneçocuk #3yaş #4yaş #5yaş #6yaş",
+   "alt_text": "10, 9, 8 ve soru işareti yazan altın sinekler.",
+   "approved": true,
+   "posted": true,
+   "posted_at": "2026-12-11T19:00:18+03:00",
+   "media_id": "18292313836295727"
+  },
+  {
+   "id": "q1-05",
+   "batch": "q1",
+   "type": "image",
+   "image_urls": [
+    "https://raw.githubusercontent.com/sebapsek/hupp-media/main/ig/q1/q1_05.jpg"
+   ],
+   "caption": "2 arı + 3 sinek = kaç böcek? 🐝🪰\n\nParmakla tek tek sayarak bulmak serbest! Cevabınızı yazın 👇\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #okulöncesietkinlik #saymaoyunu #matematikoyunu #çocuklaoyun #eğiticioyun #oyunlaöğrenme #anneçocuk #3yaş #4yaş #5yaş #6yaş #7yaş",
+   "alt_text": "İki arı ve üç sinek: toplam kaç böcek?",
+   "approved": true,
+   "posted": true,
+   "posted_at": "2026-12-12T11:00:00+03:00",
+   "media_id": "18118638584156639"
+  },
+  {
+   "id": "q1-06",
+   "batch": "q1",
+   "type": "image",
+   "image_urls": [
+    "https://raw.githubusercontent.com/sebapsek/hupp-media/main/ig/q1/q1_06.jpg"
+   ],
+   "caption": "Hadi sayalım! Bu resimde kaç sinek var? 🪰\n\nKüçükler parmakla, büyükler gözle saysın 😄 Cevaplar yorumlara 👇\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #dikkatoyunu #bulmaca #görselalgı #dikkatgeliştirme #evdeetkinlik #çocuklaoyun #anneçocukoyunları #okulöncesietkinlik",
+   "alt_text": "Kartın üzerine dağılmış sinekler: kaç tane?",
+   "approved": true,
+   "posted": false
+  },
+  {
+   "id": "q1-07",
+   "batch": "q1",
+   "type": "image",
+   "image_urls": [
+    "https://raw.githubusercontent.com/sebapsek/hupp-media/main/ig/q1/q1_07.jpg"
+   ],
+   "caption": "A harfiyle başlayan böcek hangisi? 🐝🔤\n\nİpucu: bal yapar, vız vız uçar! Bildiniz mi? 👇\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #harföğreniyorum #okumayazma #1sınıf #okulahazırlık #anasınıfı #kelimeoyunu #türkçeoyun #eğiticioyunlar #ilkokuletkinlikleri",
+   "alt_text": "Büyük A harfi ve bir arı: A ile başlayan böcek.",
+   "approved": true,
+   "posted": false
+  },
+  {
+   "id": "q1-08",
+   "batch": "q1",
+   "type": "image",
+   "image_urls": [
+    "https://raw.githubusercontent.com/sebapsek/hupp-media/main/ig/q1/q1_08.jpg"
+   ],
+   "caption": "Sineklerin sırtındaki harfler karışmış: I, A, R 🔤\n\nDoğru sıralayınca hangi böcek çıkıyor? 👇 Maxi profilindeki kelime oyunlarının tadında!\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #harföğreniyorum #okumayazma #1sınıf #okulahazırlık #anasınıfı #kelimeoyunu #türkçeoyun #eğiticioyunlar #ilkokuletkinlikleri",
+   "alt_text": "Sırtında I, A, R harfleri olan sinekler: doğru sıralayınca hangi kelime çıkar?",
+   "approved": true,
+   "posted": false
+  },
+  {
+   "id": "q1-09",
+   "batch": "q1",
+   "type": "image",
+   "image_urls": [
+    "https://raw.githubusercontent.com/sebapsek/hupp-media/main/ig/q1/q1_09.jpg"
+   ],
+   "caption": "Mini profili 3-4 yaş içindir 🟢\n\n🐌 Yavaş böcekler, süre baskısı yok\n🔊 Süpürge konuşarak yol gösterir\n🔵 Noktalarla ilk sayma adımları\n\nOkuma bilmeyen minikler de tek başına oynayabilir 🤍\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #3yaş #4yaş #3yaşetkinlik #4yaşetkinlik #okulöncesi #annebebek #anneçocuk #eğiticioyun #çocukgelişimi",
+   "alt_text": "Mini profili: 3-4 yaş için yavaş böcekler ve sesli rehberlik.",
+   "approved": true,
+   "posted": false
+  },
+  {
+   "id": "q1-10",
+   "batch": "q1",
+   "type": "image",
+   "image_urls": [
+    "https://raw.githubusercontent.com/sebapsek/hupp-media/main/ig/q1/q1_10.jpg"
+   ],
+   "caption": "Midi profili 5-6 yaş içindir 🔵\n\n🔢 10'a kadar sayma ve sıralama\n✌️ İkişer ikişer sayma\n🔤 İlk harf oyunları\n\nOkula hazırlık döneminde eğlenceli bir tekrar!\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #5yaş #6yaş #5yaşetkinlik #6yaşetkinlik #anasınıfı #okulahazırlık #eğiticioyun #harföğreniyorum",
+   "alt_text": "Midi profili: 5-6 yaş için sayma ve ilk harf oyunları.",
+   "approved": true,
+   "posted": false
+  },
+  {
+   "id": "q1-11",
+   "batch": "q1",
+   "type": "image",
+   "image_urls": [
+    "https://raw.githubusercontent.com/sebapsek/hupp-media/main/ig/q1/q1_11.jpg"
+   ],
+   "caption": "Maxi profili 7-8 yaş içindir 🩷\n\n🔢 3'er, 4'er, 5'er ritmik sayma, geriye sayma, toplama\n📖 Kelime oyunları\n⚡ Zorluk çocuğun başarısına göre ayarlanır\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #7yaş #8yaş #1sınıf #2sınıf #ilkokul #okumayazma #matematikoyunu #eğiticioyun",
+   "alt_text": "Maxi profili: 7-8 yaş için ritmik sayma, toplama ve kelime oyunları.",
+   "approved": true,
+   "posted": false
+  },
+  {
+   "id": "q1-12",
+   "batch": "q1",
+   "type": "image",
+   "image_urls": [
+    "https://raw.githubusercontent.com/sebapsek/hupp-media/main/ig/q1/q1_12.jpg"
+   ],
+   "caption": "1. dünya: Evimiz 🏠\n\nSalondan mutfağa 8 oda, her yerde sinek var! Hupp hepsini nazikçe yakalıyor, sonra bahçeye bırakıyor 🌸\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #çocukoyunları #mobiloyun #androidoyun #reklamsızoyun #eğiticiuygulama #okulöncesi #çocukgelişimi #ebeveynlik #annelik",
+   "alt_text": "Pencere, tablo ve halı olan bir oda: Evimiz dünyası.",
+   "approved": true,
+   "posted": false
+  },
+  {
+   "id": "q1-13",
+   "batch": "q1",
+   "type": "image",
+   "image_urls": [
+    "https://raw.githubusercontent.com/sebapsek/hupp-media/main/ig/q1/q1_13.jpg"
+   ],
+   "caption": "2. dünya: Çiçek Bahçesi 🌸\n\nArılar, kelebekler ve zikzak uçan misafirler… Çiçeklerin arasında 8 yeni oda seni bekliyor!\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #çocukoyunları #mobiloyun #androidoyun #reklamsızoyun #eğiticiuygulama #okulöncesi #çocukgelişimi #ebeveynlik #annelik",
+   "alt_text": "Güneş, bulut, çiçekler ve çit olan bir bahçe: Çiçek Bahçesi dünyası.",
+   "approved": true,
+   "posted": false
+  },
+  {
+   "id": "q1-14",
+   "batch": "q1",
+   "type": "image",
+   "image_urls": [
+    "https://raw.githubusercontent.com/sebapsek/hupp-media/main/ig/q1/q1_14.jpg"
+   ],
+   "caption": "3. dünya: Kamp Ormanı 🌲🏕️\n\nÇam ağaçları, çadır, kamp ateşi ve parıldayan ateş böcekleri… Macera burada devam ediyor!\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #çocukoyunları #mobiloyun #androidoyun #reklamsızoyun #eğiticiuygulama #okulöncesi #çocukgelişimi #ebeveynlik #annelik",
+   "alt_text": "Çam ağaçları, çadır ve kamp ateşi olan orman: Kamp Ormanı dünyası.",
+   "approved": true,
+   "posted": false
+  },
+  {
+   "id": "q1-15",
+   "batch": "q1",
+   "type": "image",
+   "image_urls": [
+    "https://raw.githubusercontent.com/sebapsek/hupp-media/main/ig/q1/q1_15.jpg"
+   ],
+   "caption": "Nasıl oynanır? Çok kolay! ☝️\n\nSüpürgeyi tek parmakla sürükle, böceğe yaklaş ve… Hupp! 🌀 3 yaşındaki minikler bile hemen öğreniyor.\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #çocukoyunları #mobiloyun #androidoyun #reklamsızoyun #eğiticiuygulama #okulöncesi #çocukgelişimi #ebeveynlik #annelik",
+   "alt_text": "Parmakla sürüklenen süpürge ve yakalanacak sinek.",
+   "approved": true,
+   "posted": false
+  },
+  {
+   "id": "q1-16",
+   "batch": "q1",
+   "type": "image",
+   "image_urls": [
+    "https://raw.githubusercontent.com/sebapsek/hupp-media/main/ig/q1/q1_16.jpg"
+   ],
+   "caption": "Okuma bilmiyor ama tek başına oynuyor! 🔊\n\nHupp! çocuğa sesle yol gösterir: \"Üç sinek yakala!\" Basılacak düğme de parlayıp ses verir. Mini profilinde süre baskısı da yok 🤍\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #okulöncesi #3yaş #4yaş #okumabilmeyen #sesliyönlendirme #eğiticioyun #annebebek #çocukgelişimi",
+   "alt_text": "Konuşan süpürge: Üç sinek yakala!",
+   "approved": true,
+   "posted": false
+  },
+  {
+   "id": "q1-17",
+   "batch": "q1",
+   "type": "image",
+   "image_urls": [
+    "https://raw.githubusercontent.com/sebapsek/hupp-media/main/ig/q1/q1_17.jpg"
+   ],
+   "caption": "Hupp'ın sözü: hiçbir böceğe zarar gelmez! 🌸\n\nOda bitince bütün böcekler bahçeye bırakılır, el sallayıp uçarlar. Çocuklara canlılara nazik olmayı oyunla anlatmanın tatlı bir yolu 🤍\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #doğasevgisi #hayvansevgisi #değerlereğitimi #okulöncesi #çocuklariçin #eğiticioyun #nazikol",
+   "alt_text": "Böcekler bahçeye bırakılıyor: hiçbirine zarar gelmez.",
+   "approved": true,
+   "posted": false
+  },
+  {
+   "id": "q1-18",
+   "batch": "q1",
+   "type": "image",
+   "image_urls": [
+    "https://raw.githubusercontent.com/sebapsek/hupp-media/main/ig/q1/q1_18.jpg"
+   ],
+   "caption": "Hafta sonu için ekransız bir etkinlik: kağıt sinek avı! ✂️🪰\n\n1️⃣ Kağıttan sinekler kesin\n2️⃣ Üstüne harf ya da sayı yazın\n3️⃣ Odaya saklayın\n4️⃣ Çocuk bulsun ve sırayla dizsin\n\nKaydedin, hafta sonu deneyin 📌\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #ekransızetkinlik #evdeetkinlik #haftasonuetkinliği #okulöncesietkinlik #montessorievde #anneçocukaktivite #elişi",
+   "alt_text": "Ekransız etkinlik adımları: kağıttan sinek kes, harf ya da sayı yaz, sakla, buldur.",
+   "approved": true,
+   "posted": false
+  },
+  {
+   "id": "q1-19",
+   "batch": "q1",
+   "type": "image",
+   "image_urls": [
+    "https://raw.githubusercontent.com/sebapsek/hupp-media/main/ig/q1/q1_19.jpg"
+   ],
+   "caption": "Dikkat oyunu! 👀 Bu resimdeki böceklerden hangisi diğerlerinden farklı?\n\nBulan miniklere alkış 👏 Cevabınızı yazın 👇\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #dikkatoyunu #bulmaca #görselalgı #dikkatgeliştirme #evdeetkinlik #çocuklaoyun #anneçocukoyunları #okulöncesietkinlik",
+   "alt_text": "Sekiz arı ve bir altın sinek: hangisi farklı?",
+   "approved": true,
+   "posted": false
+  },
+  {
+   "id": "q1-20",
+   "batch": "q1",
+   "type": "image",
+   "image_urls": [
+    "https://raw.githubusercontent.com/sebapsek/hupp-media/main/ig/q1/q1_20.jpg"
+   ],
+   "caption": "Reklam yok, satın alma yok, veri toplama yok, internet gerekmez 🤍\n\nÇocuğunuz oynarken siz gönül rahatlığıyla kahvenizi için ☕\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #reklamsızoyun #güvenliuygulama #ekransüresi #bilinçliebeveyn #ebeveynlik #annelik #babalık #eğiticiuygulama",
+   "alt_text": "Reklamsız, internetsiz, güvenli: Hupp! ebeveyn kartı.",
+   "approved": true,
+   "posted": false
+  }
+ ]
 }

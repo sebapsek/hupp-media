@@ -48,8 +48,14 @@
       ],
       "approved": true,
       "posted": {
-        "instagram": null,
-        "youtube": null,
+        "instagram": {
+          "at": "2026-12-16T14:01:28+03:00",
+          "id": "18225537133354410"
+        },
+        "youtube": {
+          "at": "2026-12-16T14:01:38+03:00",
+          "id": "4-IjmkuWI2M"
+        },
         "tiktok": null
       }
     },

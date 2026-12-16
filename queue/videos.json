@@ -75,7 +75,10 @@
       ],
       "approved": true,
       "posted": {
-        "instagram": null,
+        "instagram": {
+          "at": "2026-12-16T18:00:49+03:00",
+          "id": "18035727749683102"
+        },
         "youtube": null,
         "tiktok": null
       }

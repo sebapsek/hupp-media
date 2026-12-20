@@ -229,9 +229,11 @@
       "caption": "Okuma bilmiyor ama tek başına oynuyor! 🔊\n\nHupp! çocuğa sesle yol gösterir: \"Üç sinek yakala!\" Basılacak düğme de parlayıp ses verir. Mini profilinde süre baskısı da yok 🤍\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #okulöncesi #3yaş #4yaş #okumabilmeyen #sesliyönlendirme #eğiticioyun #annebebek #çocukgelişimi",
       "alt_text": "Konuşan süpürge: Üç sinek yakala!",
       "approved": true,
-      "posted": false,
+      "posted": true,
       "attempted_at": "2026-12-19T11:00:00+03:00",
-      "note": "11:00 denemesi Instagram rate-limit hatası döndürdü; önceki örneklerde gönderi yine de yayınlanmıştı. Doğrulanamadı (Windsor önbelleği eski). Yeniden paylaşmadan ÖNCE get_data ile 2026-12-19 08:00Z civarı bu caption'lı gönderi var mı kontrol edin."
+      "note": "Rate-limit hatasına rağmen yayınlanmış; 2026-12-20 get_data ile doğrulandı.",
+      "posted_at": "2026-12-19T11:00:21+03:00",
+      "media_id": "18356035843283762"
     },
     {
       "id": "q1-17",

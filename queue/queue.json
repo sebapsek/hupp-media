@@ -245,7 +245,10 @@
       "caption": "Hupp'ın sözü: hiçbir böceğe zarar gelmez! 🌸\n\nOda bitince bütün böcekler bahçeye bırakılır, el sallayıp uçarlar. Çocuklara canlılara nazik olmayı oyunla anlatmanın tatlı bir yolu 🤍\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #doğasevgisi #hayvansevgisi #değerlereğitimi #okulöncesi #çocuklariçin #eğiticioyun #nazikol",
       "alt_text": "Böcekler bahçeye bırakılıyor: hiçbirine zarar gelmez.",
       "approved": true,
-      "posted": false
+      "posted": true,
+      "posted_at": "2026-12-20T11:00:21+03:00",
+      "media_id": "18117146471268673",
+      "note": "API rate-limit hatası döndü ama gönderi yayınlandı; get_data ile doğrulandı."
     },
     {
       "id": "q1-18",

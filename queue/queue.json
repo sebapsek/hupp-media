@@ -260,7 +260,10 @@
       "caption": "Hafta sonu için ekransız bir etkinlik: kağıt sinek avı! ✂️🪰\n\n1️⃣ Kağıttan sinekler kesin\n2️⃣ Üstüne harf ya da sayı yazın\n3️⃣ Odaya saklayın\n4️⃣ Çocuk bulsun ve sırayla dizsin\n\nKaydedin, hafta sonu deneyin 📌\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #ekransızetkinlik #evdeetkinlik #haftasonuetkinliği #okulöncesietkinlik #montessorievde #anneçocukaktivite #elişi",
       "alt_text": "Ekransız etkinlik adımları: kağıttan sinek kes, harf ya da sayı yaz, sakla, buldur.",
       "approved": true,
-      "posted": false
+      "posted": true,
+      "posted_at": "2026-12-21T11:00:16+03:00",
+      "media_id": "18159586978533649",
+      "note": "API rate-limit hatası döndü ama gönderi yayınlandı (tek kopya); get_data ile doğrulandı, yeniden denenmedi."
     },
     {
       "id": "q1-19",

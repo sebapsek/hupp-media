@@ -288,6 +288,114 @@
       "alt_text": "Reklamsız, internetsiz, güvenli: Hupp! ebeveyn kartı.",
       "approved": true,
       "posted": false
+    },
+    {
+      "id": "q2-01",
+      "batch": "q2",
+      "type": "image",
+      "image_urls": [
+        "https://raw.githubusercontent.com/sebapsek/hupp-media/main/ig/q2/q2_01.jpg"
+      ],
+      "caption": "Üçer üçer sayıyoruz: 3, 6, 9… ✨\n\nSıradaki altın sineğin sırtında hangi sayı olmalı? Cevabı yorumlara yazın 👇\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #ritmiksayma #matematikoyunu #1sınıf #oyunlaöğrenme",
+      "alt_text": "Sırtında 3, 6, 9 ve soru işareti yazan altın sinekler: sıradaki sayı hangisi?",
+      "approved": false,
+      "posted": false
+    },
+    {
+      "id": "q2-02",
+      "batch": "q2",
+      "type": "image",
+      "image_urls": [
+        "https://raw.githubusercontent.com/sebapsek/hupp-media/main/ig/q2/q2_02.jpg"
+      ],
+      "caption": "Bir arı çiçeğe konmaya gitmiş! 🐝🌼\n\n6, 7, ?, 9… Aradaki eksik sayı hangisi? 👇\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #eksiksayı #saymaoyunu #okulöncesietkinlik #anasınıfı",
+      "alt_text": "Sırtında 6, 7, soru işareti ve 9 yazan arılar: eksik sayı hangisi?",
+      "approved": false,
+      "posted": false
+    },
+    {
+      "id": "q2-03",
+      "batch": "q2",
+      "type": "image",
+      "image_urls": [
+        "https://raw.githubusercontent.com/sebapsek/hupp-media/main/ig/q2/q2_03.jpg"
+      ],
+      "caption": "4 altın sinek + 2 arı = kaç böcek? ✨🐝\n\nÖnce sinekleri, sonra arıları sayın; hepsi kaç tane oldu? 👇\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #toplama #matematikoyunu #okulahazırlık #çocuklaoyun",
+      "alt_text": "Dört altın sinek ve iki arı: toplam kaç böcek?",
+      "approved": false,
+      "posted": false
+    },
+    {
+      "id": "q2-04",
+      "batch": "q2",
+      "type": "image",
+      "image_urls": [
+        "https://raw.githubusercontent.com/sebapsek/hupp-media/main/ig/q2/q2_04.jpg"
+      ],
+      "caption": "Arılar mı daha çok, sinekler mi? 🐝🪰\n\nÖnce tahmin edin, sonra tek tek sayıp kontrol edin! Tahmininiz tuttu mu? 👇\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #karşılaştırma #saymaoyunu #okulöncesi #evdeetkinlik",
+      "alt_text": "Sol tarafta arılar, sağ tarafta sinekler: hangi tarafta daha çok böcek var?",
+      "approved": false,
+      "posted": false
+    },
+    {
+      "id": "q2-05",
+      "batch": "q2",
+      "type": "image",
+      "image_urls": [
+        "https://raw.githubusercontent.com/sebapsek/hupp-media/main/ig/q2/q2_05.jpg"
+      ],
+      "caption": "Gözler sineklerin sırtında! 👀🔤\n\nBu resimde kaç sinekte K harfi var? Bulunca K ile başlayan bir kelime de söyleyin 😊 👇\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #harföğreniyorum #harfoyunu #okumayazma #anasınıfı",
+      "alt_text": "Sırtlarında M, K, T, L ve K harfleri olan sinekler: kaç tanesinde K var?",
+      "approved": false,
+      "posted": false
+    },
+    {
+      "id": "q2-06",
+      "batch": "q2",
+      "type": "image",
+      "image_urls": [
+        "https://raw.githubusercontent.com/sebapsek/hupp-media/main/ig/q2/q2_06.jpg"
+      ],
+      "caption": "Harfler karıştı: K, Ö, B, E, C 🔤\n\nDoğru sıralayınca Hupp'ın odalarda yakaladığı misafirlerin adı çıkıyor. Bulan yazsın 👇\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #kelimeoyunu #okumayazma #1sınıf #türkçeoyun",
+      "alt_text": "Karışık harf kartları K, Ö, B, E, C: doğru sıralanınca hangi kelime çıkar?",
+      "approved": false,
+      "posted": false
+    },
+    {
+      "id": "q2-07",
+      "batch": "q2",
+      "type": "image",
+      "image_urls": [
+        "https://raw.githubusercontent.com/sebapsek/hupp-media/main/ig/q2/q2_07.jpg"
+      ],
+      "caption": "Örüntüyü yakala! 🐝🪰🪰🐝🪰🪰…\n\nSıradaki boş kutuya hangi böcek gelmeli: arı mı, sinek mi? 👇\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #örüntü #dikkatoyunu #bulmaca #okulöncesietkinlik",
+      "alt_text": "Arı, sinek, sinek, arı, sinek, sinek ve ardından soru işaretli boş kutu: sıradaki böcek hangisi?",
+      "approved": false,
+      "posted": false
+    },
+    {
+      "id": "q2-08",
+      "batch": "q2",
+      "type": "image",
+      "image_urls": [
+        "https://raw.githubusercontent.com/sebapsek/hupp-media/main/ig/q2/q2_08.jpg"
+      ],
+      "caption": "Hafta sonu için ekransız bir etkinlik: böcek gözlem yürüyüşü! 🌳🔍\n\n1️⃣ Bir kağıda arı, karınca, kelebek çizin\n2️⃣ Parkta gördükçe yanına bir çizgi çekin\n3️⃣ Böceklere dokunmadan, uzaktan izleyin\n4️⃣ Eve dönünce çizgileri sayın: en çok hangisini gördünüz?\n\nKaydedin, güneşli bir günde deneyin 📌\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #ekransızetkinlik #doğayürüyüşü #okulöncesietkinlik #anneçocukaktivite",
+      "alt_text": "Ekransız etkinlik adımları: böcek çiz, parkta gördükçe çizgi çek, dokunmadan izle, eve dönünce say.",
+      "approved": false,
+      "posted": false
+    },
+    {
+      "id": "q2-09",
+      "batch": "q2",
+      "type": "image",
+      "image_urls": [
+        "https://raw.githubusercontent.com/sebapsek/hupp-media/main/ig/q2/q2_09.jpg"
+      ],
+      "caption": "Uzun yolda, bekleme salonunda, internetin çekmediği yerde… 🚗✈️\n\nHupp! internetsiz çalışır; reklam yok, satın alma yok, veri toplama yok. Siz yolun tadını çıkarın 🤍\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #reklamsızoyun #internetsizoyun #güvenliuygulama #ebeveynlik",
+      "alt_text": "İnternetsiz, reklamsız, satın almasız: yolculukta da oynanır.",
+      "approved": false,
+      "posted": false
     }
   ]
 }

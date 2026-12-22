@@ -275,7 +275,10 @@
       "caption": "Dikkat oyunu! 👀 Bu resimdeki böceklerden hangisi diğerlerinden farklı?\n\nBulan miniklere alkış 👏 Cevabınızı yazın 👇\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #dikkatoyunu #bulmaca #görselalgı #dikkatgeliştirme #evdeetkinlik #çocuklaoyun #anneçocukoyunları #okulöncesietkinlik",
       "alt_text": "Sekiz arı ve bir altın sinek: hangisi farklı?",
       "approved": true,
-      "posted": false
+      "posted": true,
+      "posted_at": "2026-12-22T11:00:15+03:00",
+      "media_id": "18378460750245400",
+      "note": "API rate-limit hatası döndü ama gönderi yayınlandı (tek kopya); get_data ile doğrulandı, yeniden denenmedi."
     },
     {
       "id": "q1-20",

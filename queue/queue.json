@@ -290,7 +290,10 @@
       "caption": "Reklam yok, satın alma yok, veri toplama yok, internet gerekmez 🤍\n\nÇocuğunuz oynarken siz gönül rahatlığıyla kahvenizi için ☕\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #reklamsızoyun #güvenliuygulama #ekransüresi #bilinçliebeveyn #ebeveynlik #annelik #babalık #eğiticiuygulama",
       "alt_text": "Reklamsız, internetsiz, güvenli: Hupp! ebeveyn kartı.",
       "approved": true,
-      "posted": false
+      "posted": true,
+      "posted_at": "2026-12-23T11:00:16+03:00",
+      "media_id": "18178574056459286",
+      "note": "API rate-limit hatası döndü ama gönderi yayınlandı (tek kopya); get_data ile doğrulandı, yeniden denenmedi."
     },
     {
       "id": "q2-01",

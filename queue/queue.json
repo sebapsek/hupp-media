@@ -305,7 +305,10 @@
       "caption": "Üçer üçer sayıyoruz: 3, 6, 9… ✨\n\nSıradaki altın sineğin sırtında hangi sayı olmalı? Cevabı yorumlara yazın 👇\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #ritmiksayma #matematikoyunu #1sınıf #oyunlaöğrenme",
       "alt_text": "Sırtında 3, 6, 9 ve soru işareti yazan altın sinekler: sıradaki sayı hangisi?",
       "approved": true,
-      "posted": false
+      "posted": true,
+      "posted_at": "2026-12-24T11:00:16+03:00",
+      "media_id": "18106253558416781",
+      "note": "API rate-limit hatası döndü ama gönderi yayınlandı (tek kopya); get_data ile doğrulandı, yeniden denenmedi."
     },
     {
       "id": "q2-02",

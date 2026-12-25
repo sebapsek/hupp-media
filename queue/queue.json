@@ -320,7 +320,10 @@
       "caption": "Bir arı çiçeğe konmaya gitmiş! 🐝🌼\n\n6, 7, ?, 9… Aradaki eksik sayı hangisi? 👇\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #eksiksayı #saymaoyunu #okulöncesietkinlik #anasınıfı",
       "alt_text": "Sırtında 6, 7, soru işareti ve 9 yazan arılar: eksik sayı hangisi?",
       "approved": true,
-      "posted": false
+      "posted": true,
+      "posted_at": "2026-12-25T11:00:15+03:00",
+      "media_id": "18114905365929681",
+      "note": "API rate-limit hatası döndü ama gönderi yayınlandı (tek kopya); get_data ile doğrulandı, yeniden denenmedi."
     },
     {
       "id": "q2-03",

@@ -2,7 +2,7 @@
   "account_ids": {
     "instagram": "17841455292030822"
   },
-  "schedule": "10:00, 14:00, 18:00 Europe/Istanbul",
+  "schedule": "YouTube 10:00, 14:00, 17:00; Instagram 17:00 (Europe/Istanbul)",
   "rules": "Her çalıştırmada posted.instagram == null olan ilk onaylı videoyu paylaş. YouTube ve TikTok bağlıysa aynı videoyu oralara da gönder. Kişisel bilgi yok. is_ai_generated ayarlanmaz. YouTube made_for_kids = true.",
   "items": [
     {
@@ -360,18 +360,18 @@
       }
     },
     {
-      "id": "v1-13",
-      "file": "sonunda",
-      "video_url": "https://raw.githubusercontent.com/sebapsek/hupp-media/main/video/v1/sonunda.mp4",
-      "caption": "Sonuna kadar izle 😳 Torba doldukça süpürge… Gııırp! 😂 Böcekler de bahçeye 🌸\n\n📲 Google Play'de \"Hupp\" diye ara, ücretsiz indir (Android)\n\n#çocukoyunları #komikanlar #okulöncesi #mobiloyun #hupp",
-      "yt_title": "Sonunda ne oluyor? 😳 Hupp!",
-      "yt_description": "Sonuna kadar izle 😳 Torba doldukça süpürge… Gııırp! 😂 Böcekler de bahçeye 🌸\n\n📲 Google Play'de \"Hupp\" diye ara, ücretsiz indir (Android)\n\n#Shorts #çocukoyunları #komikanlar",
+      "id": "v2-01",
+      "file": "dev_sinek",
+      "video_url": "https://raw.githubusercontent.com/sebapsek/hupp-media/main/video/v1/dev_sinek.mp4",
+      "caption": "Dev sinek geldi! 😳 Torbaya sığar mı? Evet mi, hayır mı?\n\nSesi aç 🎧\n\n📲 Google Play'de \"Hupp\" diye ara, ücretsiz indir (Android)\n\n#çocukoyunları #tatminedici #asmr #okulöncesi #hupp",
+      "yt_title": "Dev sinek torbaya sığar mı? 😳 Hupp!",
+      "yt_description": "Dev sinek geldi! 😳 Torbaya sığar mı? Evet mi, hayır mı?\n\nSesi aç 🎧\n\n📲 Google Play'de \"Hupp\" diye ara, ücretsiz indir (Android)\n\n#Shorts #çocukoyunları #tatminedici",
       "yt_tags": [
         "Hupp",
         "çocuk oyunu",
+        "asmr",
         "eğitici oyun",
-        "okul öncesi",
-        "sayma oyunu"
+        "okul öncesi"
       ],
       "approved": true,
       "posted": {
@@ -381,18 +381,18 @@
       }
     },
     {
-      "id": "v1-14",
-      "file": "bahce",
-      "video_url": "https://raw.githubusercontent.com/sebapsek/hupp-media/main/video/v1/bahce.mp4",
-      "caption": "Çiçek Bahçesi'nde böcek avı 🐝🌸 x5 kombo, 24 saniye, 3 yıldız ⭐⭐⭐\n\n📲 Google Play'de \"Hupp\" diye ara, ücretsiz indir (Android)\n\n#okulöncesi #çocukoyunları #doğasevgisi #eğiticioyun #hupp",
-      "yt_title": "Bahçede böcek avı! 🐝 Hupp!",
-      "yt_description": "Çiçek Bahçesi'nde böcek avı 🐝🌸 x5 kombo, 24 saniye, 3 yıldız ⭐⭐⭐\n\n📲 Google Play'de \"Hupp\" diye ara, ücretsiz indir (Android)\n\n#Shorts #okulöncesi #çocukoyunları",
+      "id": "v2-02",
+      "file": "ka_e_mi_r_mi",
+      "video_url": "https://raw.githubusercontent.com/sebapsek/hupp-media/main/video/v1/ka_e_mi_r_mi.mp4",
+      "caption": "K A _ 🤔 Son harf E mi, R mi? Süpürgeden önce bul!\n\nSesi aç 🎧\n\n📲 Google Play'de \"Hupp\" diye ara, ücretsiz indir (Android)\n\n#kelimeoyunu #1sınıf #okumayazma #asmr #hupp",
+      "yt_title": "K A _ : E mi, R mi? 🤔 Hupp!",
+      "yt_description": "K A _ 🤔 Son harf E mi, R mi? Süpürgeden önce bul!\n\nSesi aç 🎧\n\n📲 Google Play'de \"Hupp\" diye ara, ücretsiz indir (Android)\n\n#Shorts #kelimeoyunu #1sınıf",
       "yt_tags": [
         "Hupp",
         "çocuk oyunu",
+        "asmr",
         "eğitici oyun",
-        "okul öncesi",
-        "sayma oyunu"
+        "okul öncesi"
       ],
       "approved": true,
       "posted": {
@@ -402,18 +402,270 @@
       }
     },
     {
-      "id": "v1-15",
-      "file": "sirayla",
-      "video_url": "https://raw.githubusercontent.com/sebapsek/hupp-media/main/video/v1/sirayla.mp4",
-      "caption": "Sırayla yakala: 1, 2, 3! 🔢 Okuma bilmeyen minikler bile süpürgenin sesiyle oynuyor 🔊\n\n📲 Google Play'de \"Hupp\" diye ara, ücretsiz indir (Android)\n\n#3yaş #4yaş #saymaoyunu #okulöncesietkinlik #hupp",
-      "yt_title": "Sırayla yakala: 1, 2, 3! 🔢 Hupp!",
-      "yt_description": "Sırayla yakala: 1, 2, 3! 🔢 Okuma bilmeyen minikler bile süpürgenin sesiyle oynuyor 🔊\n\n📲 Google Play'de \"Hupp\" diye ara, ücretsiz indir (Android)\n\n#Shorts #3yaş #4yaş",
+      "id": "v2-03",
+      "file": "yedi_bocek",
+      "video_url": "https://raw.githubusercontent.com/sebapsek/hupp-media/main/video/v1/yedi_bocek.mp4",
+      "caption": "7 böcek, 1 torba 🧹 Hepsi sığar mı? Evet mi, hayır mı?\n\nSesi aç 🎧\n\n📲 Google Play'de \"Hupp\" diye ara, ücretsiz indir (Android)\n\n#çocukoyunları #tatminedici #asmr #mobiloyun #hupp",
+      "yt_title": "7 böcek 1 torbaya sığar mı? 🧹 Hupp!",
+      "yt_description": "7 böcek, 1 torba 🧹 Hepsi sığar mı? Evet mi, hayır mı?\n\nSesi aç 🎧\n\n📲 Google Play'de \"Hupp\" diye ara, ücretsiz indir (Android)\n\n#Shorts #çocukoyunları #tatminedici",
       "yt_tags": [
         "Hupp",
         "çocuk oyunu",
+        "asmr",
         "eğitici oyun",
-        "okul öncesi",
-        "sayma oyunu"
+        "okul öncesi"
+      ],
+      "approved": true,
+      "posted": {
+        "instagram": null,
+        "youtube": null,
+        "tiktok": null
+      }
+    },
+    {
+      "id": "v2-04",
+      "file": "uc_ari",
+      "video_url": "https://raw.githubusercontent.com/sebapsek/hupp-media/main/video/v1/uc_ari.mp4",
+      "caption": "3 arı var, torbada 2 yer 🐝 Hangisi dışarıda kalır? Sonunda hepsi özgür 🌸\n\nSesi aç 🎧\n\n📲 Google Play'de \"Hupp\" diye ara, ücretsiz indir (Android)\n\n#çocukoyunları #saymaoyunu #asmr #doğasevgisi #hupp",
+      "yt_title": "3 arı var, torbada 2 yer 🐝 Hupp!",
+      "yt_description": "3 arı var, torbada 2 yer 🐝 Hangisi dışarıda kalır? Sonunda hepsi özgür 🌸\n\nSesi aç 🎧\n\n📲 Google Play'de \"Hupp\" diye ara, ücretsiz indir (Android)\n\n#Shorts #çocukoyunları #saymaoyunu",
+      "yt_tags": [
+        "Hupp",
+        "çocuk oyunu",
+        "asmr",
+        "eğitici oyun",
+        "okul öncesi"
+      ],
+      "approved": true,
+      "posted": {
+        "instagram": null,
+        "youtube": null,
+        "tiktok": null
+      }
+    },
+    {
+      "id": "v2-05",
+      "file": "turbo_kac",
+      "video_url": "https://raw.githubusercontent.com/sebapsek/hupp-media/main/video/v1/turbo_kac.mp4",
+      "caption": "Turbo açılıyor! ⚡ Kaç böcek yutar: 3, 5, 7? Tahminini söyle, sonra izle.\n\nSesi aç 🎧\n\n📲 Google Play'de \"Hupp\" diye ara, ücretsiz indir (Android)\n\n#saymaoyunu #tatminedici #asmr #mobiloyun #hupp",
+      "yt_title": "Turbo kaç böcek yutar? ⚡ 3, 5, 7 Hupp!",
+      "yt_description": "Turbo açılıyor! ⚡ Kaç böcek yutar: 3, 5, 7? Tahminini söyle, sonra izle.\n\nSesi aç 🎧\n\n📲 Google Play'de \"Hupp\" diye ara, ücretsiz indir (Android)\n\n#Shorts #saymaoyunu #tatminedici",
+      "yt_tags": [
+        "Hupp",
+        "çocuk oyunu",
+        "asmr",
+        "eğitici oyun",
+        "okul öncesi"
+      ],
+      "approved": true,
+      "posted": {
+        "instagram": null,
+        "youtube": null,
+        "tiktok": null
+      }
+    },
+    {
+      "id": "v2-06",
+      "file": "kuzu_tuzak",
+      "video_url": "https://raw.githubusercontent.com/sebapsek/hupp-media/main/video/v1/kuzu_tuzak.mp4",
+      "caption": "İçlerinde 3 tuzak harf var 👀 Süpürge yanlış harf yutar mı?\n\nSesi aç 🎧\n\n📲 Google Play'de \"Hupp\" diye ara, ücretsiz indir (Android)\n\n#kelimeoyunu #1sınıf #okumayazma #asmr #hupp",
+      "yt_title": "Yanlış harfi yutar mı? K-U-Z-U 🐑 Hupp!",
+      "yt_description": "İçlerinde 3 tuzak harf var 👀 Süpürge yanlış harf yutar mı?\n\nSesi aç 🎧\n\n📲 Google Play'de \"Hupp\" diye ara, ücretsiz indir (Android)\n\n#Shorts #kelimeoyunu #1sınıf",
+      "yt_tags": [
+        "Hupp",
+        "çocuk oyunu",
+        "asmr",
+        "eğitici oyun",
+        "okul öncesi"
+      ],
+      "approved": true,
+      "posted": {
+        "instagram": null,
+        "youtube": null,
+        "tiktok": null
+      }
+    },
+    {
+      "id": "v2-07",
+      "file": "alti_saniye",
+      "video_url": "https://raw.githubusercontent.com/sebapsek/hupp-media/main/video/v1/alti_saniye.mp4",
+      "caption": "6 saniyede 2 sinek ⏱️ Yetişir mi, yetişmez mi?\n\nSesi aç 🎧\n\n📲 Google Play'de \"Hupp\" diye ara, ücretsiz indir (Android)\n\n#çocukoyunları #okulöncesi #asmr #mobiloyun #hupp",
+      "yt_title": "6 saniyede 2 sinek! Yetişir mi? ⏱️ Hupp!",
+      "yt_description": "6 saniyede 2 sinek ⏱️ Yetişir mi, yetişmez mi?\n\nSesi aç 🎧\n\n📲 Google Play'de \"Hupp\" diye ara, ücretsiz indir (Android)\n\n#Shorts #çocukoyunları #okulöncesi",
+      "yt_tags": [
+        "Hupp",
+        "çocuk oyunu",
+        "asmr",
+        "eğitici oyun",
+        "okul öncesi"
+      ],
+      "approved": true,
+      "posted": {
+        "instagram": null,
+        "youtube": null,
+        "tiktok": null
+      }
+    },
+    {
+      "id": "v2-08",
+      "file": "bahce_son",
+      "video_url": "https://raw.githubusercontent.com/sebapsek/hupp-media/main/video/v1/bahce_son.mp4",
+      "caption": "Bahçede 6 böcek var 🌸 Sonuncusu kaçar mı? Evet mi, hayır mı?\n\nSesi aç 🎧\n\n📲 Google Play'de \"Hupp\" diye ara, ücretsiz indir (Android)\n\n#çocukoyunları #tatminedici #asmr #okulöncesi #hupp",
+      "yt_title": "Sonuncu böcek kaçar mı? 🌸 Hupp!",
+      "yt_description": "Bahçede 6 böcek var 🌸 Sonuncusu kaçar mı? Evet mi, hayır mı?\n\nSesi aç 🎧\n\n📲 Google Play'de \"Hupp\" diye ara, ücretsiz indir (Android)\n\n#Shorts #çocukoyunları #tatminedici",
+      "yt_tags": [
+        "Hupp",
+        "çocuk oyunu",
+        "asmr",
+        "eğitici oyun",
+        "okul öncesi"
+      ],
+      "approved": true,
+      "posted": {
+        "instagram": null,
+        "youtube": null,
+        "tiktok": null
+      }
+    },
+    {
+      "id": "v2-09",
+      "file": "cay_l_mi_y_mi",
+      "video_url": "https://raw.githubusercontent.com/sebapsek/hupp-media/main/video/v1/cay_l_mi_y_mi.mp4",
+      "caption": "Ç A _ 🧲 Son harf L mi, Y mi? Mıknatıstan önce bul!\n\nSesi aç 🎧\n\n📲 Google Play'de \"Hupp\" diye ara, ücretsiz indir (Android)\n\n#kelimeoyunu #1sınıf #okumayazma #asmr #hupp",
+      "yt_title": "Ç A _ : L mi, Y mi? 🧲 Hupp!",
+      "yt_description": "Ç A _ 🧲 Son harf L mi, Y mi? Mıknatıstan önce bul!\n\nSesi aç 🎧\n\n📲 Google Play'de \"Hupp\" diye ara, ücretsiz indir (Android)\n\n#Shorts #kelimeoyunu #1sınıf",
+      "yt_tags": [
+        "Hupp",
+        "çocuk oyunu",
+        "asmr",
+        "eğitici oyun",
+        "okul öncesi"
+      ],
+      "approved": true,
+      "posted": {
+        "instagram": null,
+        "youtube": null,
+        "tiktok": null
+      }
+    },
+    {
+      "id": "v2-10",
+      "file": "altin_kacar_mi",
+      "video_url": "https://raw.githubusercontent.com/sebapsek/hupp-media/main/video/v1/altin_kacar_mi.mp4",
+      "caption": "Altın sinek 100 puan ✨ Kaçar mı, yakalanır mı?\n\nSesi aç 🎧\n\n📲 Google Play'de \"Hupp\" diye ara, ücretsiz indir (Android)\n\n#çocukoyunları #tatminedici #asmr #mobiloyun #hupp",
+      "yt_title": "Altın sinek kaçar mı? ✨ Hupp!",
+      "yt_description": "Altın sinek 100 puan ✨ Kaçar mı, yakalanır mı?\n\nSesi aç 🎧\n\n📲 Google Play'de \"Hupp\" diye ara, ücretsiz indir (Android)\n\n#Shorts #çocukoyunları #tatminedici",
+      "yt_tags": [
+        "Hupp",
+        "çocuk oyunu",
+        "asmr",
+        "eğitici oyun",
+        "okul öncesi"
+      ],
+      "approved": true,
+      "posted": {
+        "instagram": null,
+        "youtube": null,
+        "tiktok": null
+      }
+    },
+    {
+      "id": "v2-11",
+      "file": "uc_dunya_yaris",
+      "video_url": "https://raw.githubusercontent.com/sebapsek/hupp-media/main/video/v1/uc_dunya_yaris.mp4",
+      "caption": "3 dünya yarışıyor 🏠🌸🏕️ Birini seç! Kim önce bitirir?\n\nSesi aç 🎧\n\n📲 Google Play'de \"Hupp\" diye ara, ücretsiz indir (Android)\n\n#çocukoyunları #asmr #okulöncesi #mobiloyun #hupp",
+      "yt_title": "3 dünya yarışıyor! Birini seç 🏁 Hupp!",
+      "yt_description": "3 dünya yarışıyor 🏠🌸🏕️ Birini seç! Kim önce bitirir?\n\nSesi aç 🎧\n\n📲 Google Play'de \"Hupp\" diye ara, ücretsiz indir (Android)\n\n#Shorts #çocukoyunları #asmr",
+      "yt_tags": [
+        "Hupp",
+        "çocuk oyunu",
+        "asmr",
+        "eğitici oyun",
+        "okul öncesi"
+      ],
+      "approved": true,
+      "posted": {
+        "instagram": null,
+        "youtube": null,
+        "tiktok": null
+      }
+    },
+    {
+      "id": "v2-12",
+      "file": "sira_noktalar",
+      "video_url": "https://raw.githubusercontent.com/sebapsek/hupp-media/main/video/v1/sira_noktalar.mp4",
+      "caption": "Noktaları say: 1, 2, 3 🔢 Süpürge sırayı şaşırır mı?\n\nSesi aç 🎧\n\n📲 Google Play'de \"Hupp\" diye ara, ücretsiz indir (Android)\n\n#saymaoyunu #okulöncesi #3yaş #asmr #hupp",
+      "yt_title": "1, 2, 3: sırayı şaşırır mı? 🔢 Hupp!",
+      "yt_description": "Noktaları say: 1, 2, 3 🔢 Süpürge sırayı şaşırır mı?\n\nSesi aç 🎧\n\n📲 Google Play'de \"Hupp\" diye ara, ücretsiz indir (Android)\n\n#Shorts #saymaoyunu #okulöncesi",
+      "yt_tags": [
+        "Hupp",
+        "çocuk oyunu",
+        "asmr",
+        "eğitici oyun",
+        "okul öncesi"
+      ],
+      "approved": true,
+      "posted": {
+        "instagram": null,
+        "youtube": null,
+        "tiktok": null
+      }
+    },
+    {
+      "id": "v2-13",
+      "file": "tren_once_bul",
+      "video_url": "https://raw.githubusercontent.com/sebapsek/hupp-media/main/video/v1/tren_once_bul.mp4",
+      "caption": "4 harfli kelime ne? 🤔 Süpürgeden önce bul!\n\nSesi aç 🎧\n\n📲 Google Play'de \"Hupp\" diye ara, ücretsiz indir (Android)\n\n#kelimeoyunu #1sınıf #okumayazma #asmr #hupp",
+      "yt_title": "Bu 4 harfli kelime ne? T _ _ _ 🚂 Hupp!",
+      "yt_description": "4 harfli kelime ne? 🤔 Süpürgeden önce bul!\n\nSesi aç 🎧\n\n📲 Google Play'de \"Hupp\" diye ara, ücretsiz indir (Android)\n\n#Shorts #kelimeoyunu #1sınıf",
+      "yt_tags": [
+        "Hupp",
+        "çocuk oyunu",
+        "asmr",
+        "eğitici oyun",
+        "okul öncesi"
+      ],
+      "approved": true,
+      "posted": {
+        "instagram": null,
+        "youtube": null,
+        "tiktok": null
+      }
+    },
+    {
+      "id": "v2-14",
+      "file": "alti_cop",
+      "video_url": "https://raw.githubusercontent.com/sebapsek/hupp-media/main/video/v1/alti_cop.mp4",
+      "caption": "Yerde 6 çöp var 🧹 Hepsini yutabilir mi? Evet mi, hayır mı?\n\nSesi aç 🎧\n\n📲 Google Play'de \"Hupp\" diye ara, ücretsiz indir (Android)\n\n#çocukoyunları #tatminedici #asmr #okulöncesi #hupp",
+      "yt_title": "6 çöp! Hepsini yutabilir mi? 🧹 Hupp!",
+      "yt_description": "Yerde 6 çöp var 🧹 Hepsini yutabilir mi? Evet mi, hayır mı?\n\nSesi aç 🎧\n\n📲 Google Play'de \"Hupp\" diye ara, ücretsiz indir (Android)\n\n#Shorts #çocukoyunları #tatminedici",
+      "yt_tags": [
+        "Hupp",
+        "çocuk oyunu",
+        "asmr",
+        "eğitici oyun",
+        "okul öncesi"
+      ],
+      "approved": true,
+      "posted": {
+        "instagram": null,
+        "youtube": null,
+        "tiktok": null
+      }
+    },
+    {
+      "id": "v2-15",
+      "file": "uc_yas_yedi_yas",
+      "video_url": "https://raw.githubusercontent.com/sebapsek/hupp-media/main/video/v1/uc_yas_yedi_yas.mp4",
+      "caption": "3 yaş 2 sinek yakalıyor, 7 yaş KUZU yazıyor 🏁 Kim önce bitirir?\n\nSesi aç 🎧\n\n📲 Google Play'de \"Hupp\" diye ara, ücretsiz indir (Android)\n\n#3yaş #7yaş #çocukoyunları #asmr #hupp",
+      "yt_title": "3 yaş mı, 7 yaş mı? Kim önce bitirir? 🏁 Hupp!",
+      "yt_description": "3 yaş 2 sinek yakalıyor, 7 yaş KUZU yazıyor 🏁 Kim önce bitirir?\n\nSesi aç 🎧\n\n📲 Google Play'de \"Hupp\" diye ara, ücretsiz indir (Android)\n\n#Shorts #3yaş #7yaş",
+      "yt_tags": [
+        "Hupp",
+        "çocuk oyunu",
+        "asmr",
+        "eğitici oyun",
+        "okul öncesi"
       ],
       "approved": true,
       "posted": {

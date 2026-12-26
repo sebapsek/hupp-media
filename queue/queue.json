@@ -335,7 +335,10 @@
       "caption": "4 altın sinek + 2 arı = kaç böcek? ✨🐝\n\nÖnce sinekleri, sonra arıları sayın; hepsi kaç tane oldu? 👇\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #toplama #matematikoyunu #okulahazırlık #çocuklaoyun",
       "alt_text": "Dört altın sinek ve iki arı: toplam kaç böcek?",
       "approved": true,
-      "posted": false
+      "posted": true,
+      "posted_at": "2026-12-26T11:00:20+03:00",
+      "media_id": "18176435833482281",
+      "note": "API rate-limit hatası döndü ama gönderi yayınlandı (tek kopya); get_data ile doğrulandı, yeniden denenmedi."
     },
     {
       "id": "q2-04",

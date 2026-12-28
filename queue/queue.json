@@ -365,7 +365,10 @@
       "caption": "Gözler sineklerin sırtında! 👀🔤\n\nBu resimde kaç sinekte K harfi var? Bulunca K ile başlayan bir kelime de söyleyin 😊 👇\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #harföğreniyorum #harfoyunu #okumayazma #anasınıfı",
       "alt_text": "Sırtlarında M, K, T, L ve K harfleri olan sinekler: kaç tanesinde K var?",
       "approved": true,
-      "posted": false
+      "posted": true,
+      "posted_at": "2026-12-28T11:00:24+03:00",
+      "media_id": "18112733471205668",
+      "note": "API rate-limit hatası döndü ama gönderi yayınlandı (tek kopya); get_data ile doğrulandı, yeniden denenmedi."
     },
     {
       "id": "q2-06",

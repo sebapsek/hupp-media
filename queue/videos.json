@@ -435,9 +435,15 @@
       ],
       "approved": true,
       "posted": {
-        "instagram": null,
+        "instagram": {
+          "at": "2026-12-28T17:00:56+03:00",
+          "id": "18160121104529644"
+        },
         "youtube": null,
-        "tiktok": null
+        "tiktok": null,
+        "tiktok_notified": {
+          "at": "2026-12-28T17:00:56+03:00"
+        }
       }
     },
     {

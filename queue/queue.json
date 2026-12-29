@@ -380,7 +380,10 @@
       "caption": "Harfler karıştı: K, Ö, B, E, C 🔤\n\nDoğru sıralayınca Hupp'ın odalarda yakaladığı misafirlerin adı çıkıyor. Bulan yazsın 👇\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #kelimeoyunu #okumayazma #1sınıf #türkçeoyun",
       "alt_text": "Karışık harf kartları K, Ö, B, E, C: doğru sıralanınca hangi kelime çıkar?",
       "approved": true,
-      "posted": false
+      "posted": true,
+      "posted_at": "2026-12-29T11:00:22+03:00",
+      "media_id": "18124950775974640",
+      "note": "API rate-limit hatası döndü ama gönderi yayınlandı (tek kopya); get_data ile doğrulandı, yeniden denenmedi."
     },
     {
       "id": "q2-07",

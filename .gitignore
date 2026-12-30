@@ -1,0 +1,5 @@
+kit/__pycache__/
+kit/out/
+kit/pages_*.txt
+kit/posts_*.json
+kit/q*_*.html

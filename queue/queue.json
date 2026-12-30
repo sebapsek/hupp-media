@@ -395,7 +395,10 @@
       "caption": "Örüntüyü yakala! 🐝🪰🪰🐝🪰🪰…\n\nSıradaki boş kutuya hangi böcek gelmeli: arı mı, sinek mi? 👇\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #örüntü #dikkatoyunu #bulmaca #okulöncesietkinlik",
       "alt_text": "Arı, sinek, sinek, arı, sinek, sinek ve ardından soru işaretli boş kutu: sıradaki böcek hangisi?",
       "approved": true,
-      "posted": false
+      "posted": true,
+      "posted_at": "2026-12-30T11:00:21+03:00",
+      "media_id": "18131094859931131",
+      "note": "API rate-limit hatası döndü ama gönderi yayınlandı (tek kopya); get_data ile doğrulandı, yeniden denenmedi."
     },
     {
       "id": "q2-08",

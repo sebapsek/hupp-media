@@ -410,7 +410,10 @@
       "caption": "Hafta sonu için ekransız bir etkinlik: böcek gözlem yürüyüşü! 🌳🔍\n\n1️⃣ Bir kağıda arı, karınca, kelebek çizin\n2️⃣ Parkta gördükçe yanına bir çizgi çekin\n3️⃣ Böceklere dokunmadan, uzaktan izleyin\n4️⃣ Eve dönünce çizgileri sayın: en çok hangisini gördünüz?\n\nKaydedin, güneşli bir günde deneyin 📌\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #ekransızetkinlik #doğayürüyüşü #okulöncesietkinlik #anneçocukaktivite",
       "alt_text": "Ekransız etkinlik adımları: böcek çiz, parkta gördükçe çizgi çek, dokunmadan izle, eve dönünce say.",
       "approved": true,
-      "posted": false
+      "posted": true,
+      "posted_at": "2026-12-31T11:00:00+03:00",
+      "media_id": "18113370755208014",
+      "note": "API rate-limit hatası döndü ama gönderi yayınlandı (tek kopya); get_data ile doğrulandı, yeniden denenmedi."
     },
     {
       "id": "q2-09",

@@ -425,7 +425,10 @@
       "caption": "Uzun yolda, bekleme salonunda, internetin çekmediği yerde… 🚗✈️\n\nHupp! internetsiz çalışır; reklam yok, satın alma yok, veri toplama yok. Siz yolun tadını çıkarın 🤍\n\n📲 Hupp! Google Play'de ücretsiz, link profilde! (Şimdilik sadece Android)\n\n#hupp #reklamsızoyun #internetsizoyun #güvenliuygulama #ebeveynlik",
       "alt_text": "İnternetsiz, reklamsız, satın almasız: yolculukta da oynanır.",
       "approved": true,
-      "posted": false
+      "posted": true,
+      "posted_at": "2027-01-01T11:00:17+03:00",
+      "media_id": "18189104593426362",
+      "note": "API rate-limit hatası döndü ama gönderi yayınlandı (tek kopya); get_data ile doğrulandı, yeniden denenmedi."
     },
     {
       "id": "q3-01",
